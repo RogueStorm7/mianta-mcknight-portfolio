@@ -62,7 +62,16 @@ These ventures and initiatives are at different stages of development. They repr
 I value curiosity, clear communication, practical experimentation, and collaboration. I enjoy connecting people, ideas, and systems—then helping move promising ideas toward something useful, accessible, and real.
 
 I believe technology should expand human capability, not replace the human perspective.
+## Selected GitHub Projects
 
+- **[Wu-Tang Team Profile Generator](https://github.com/RogueStorm7/Wu-Tang-Team-Profile-Generator)** — A Node.js command-line application that generates team roster pages.
+- **[got-hops](https://github.com/RogueStorm7/got-hops)** — A collaborative brewery discovery application featuring location-based searches and saved favorites.
+- **[Mandalorian Social Media Network API](https://github.com/RogueStorm7/Mandalorian-Social-Media-Network-API)** — A back-end social networking API built with Express, MongoDB, and Mongoose.
+- **[Mirror Mirror](https://github.com/RogueStorm7/mirror-mirror-WOW)** — A collaborative wellness and resource platform focused on mental health and self-care.
+- **[NYC Guide](https://github.com/RogueStorm7/nyc-guide)** — A collaborative Django project.
+- **[Weather Dashboard](https://github.com/RogueStorm7/weather-dashboard)** — A JavaScript weather application using the OpenWeatherMap API.
+- **[React Portfolio](https://github.com/RogueStorm7/mm-react-portfolio)** — A React-based portfolio application.
+- 
 ## Connect
 
 - [GitHub](https://github.com/RogueStorm7)
